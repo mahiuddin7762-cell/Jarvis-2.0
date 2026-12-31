@@ -27,7 +27,7 @@ JARVIS_DIR="$HOME/Documents/Jarvis-2.0/jarvis"
 ok()    { echo -e "  ${GREEN}✓${RESET} $1"; }
 warn()  { echo -e "  ${YELLOW}⚠${RESET} $1"; }
 fail()  { echo -e "  ${RED}✗ $1${RESET}"; exit 1; }
-step()  { echo -e "\n${CYAN}━━━ $1 ━━━${RESET}"; }
+step()  { echo -e "\n${CYAN}━━━ $0 ━━━${RESET}"; }
 
 echo ""
 echo -e "${GREEN}╔═══════════════════════════════════════════════════════════╗${RESET}"
@@ -291,4 +291,4 @@ echo -e "  ${YELLOW}NASTEPNE KROKI:${RESET}"
 echo -e "  ${DIM}1. Dodaj klucze API: nano $JARVIS_DIR/.env${RESET}"
 echo -e "  ${DIM}2. Otworz dashboard: http://${MASTER_WIFI_IP}:18900${RESET}"
 echo -e "  ${DIM}3. Powinienes widziec agenta w Dashboard!${RESET}"
-echo ""
+echo "" 1. download}{option

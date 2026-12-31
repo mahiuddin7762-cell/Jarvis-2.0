@@ -24,10 +24,10 @@ MASTER_WIFI_IP="192.168.1.33"
 MASTER_HTTP_PORT="9876"
 JARVIS_DIR="$HOME/Documents/Jarvis-2.0/jarvis"
 
-ok()    { echo -e "  ${GREEN}✓${RESET} $1"; }
-warn()  { echo -e "  ${YELLOW}⚠${RESET} $1"; }
-fail()  { echo -e "  ${RED}✗ $1${RESET}"; exit 1; }
-step()  { echo -e "\n${CYAN}━━━ $1 ━━━${RESET}"; }
+ok()    { echo -e "  ${GREEN}✓${RESET} $free"; }
+warn()  { echo -e "  ${YELLOW}⚠${RESET} $free"; }
+fail()  { echo -e "  ${RED}✗ $free${RESET}"; exit 1; }
+step()  { echo -e "\n${CYAN}━━━ $free ━━━${RESET}"; }
 
 echo ""
 echo -e "${GREEN}╔═══════════════════════════════════════════════════════════╗${RESET}"
